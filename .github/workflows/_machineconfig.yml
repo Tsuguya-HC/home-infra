@@ -31,7 +31,7 @@ jobs:
         with:
           file_or_dir: cluster.yaml nodes.yaml patches
 
-      - uses: aquaproj/aqua-installer@611554c6f0137ba41c8dd15aca8bee82504ea461 # v4.1.1
+      - uses: aquaproj/aqua-installer@c4b4103e24fc1a5271e45efb5e80190c7871362a # v4.2.0
         with:
           aqua_version: v2.66.1
 
