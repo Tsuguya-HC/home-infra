@@ -6,8 +6,8 @@
       "algorithm": "sha512"
     },
     {
-      "id": "github_release/github.com/siderolabs/talos/v1.14.6/talosctl-linux-amd64",
-      "checksum": "11ACDE7F7578FFE9CBE6FB8349B34595065F597DE0842615982E350B365DE987",
+      "id": "github_release/github.com/siderolabs/talos/v1.14.8/talosctl-linux-amd64",
+      "checksum": "CB13F4841D9C41763BF5E95A8A069BFAC5D5E914BB99D4D0F3D53CE3B63A7ECE",
       "algorithm": "sha256"
     },
     {
