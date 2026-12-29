@@ -78,7 +78,7 @@ make -s genconfig > /dev/null 2>&1
 echo "machine configs rendered"
 
 if [ "$etcd" = true ]; then
-  # Worker configs do not carry cluster.etcd.ca; no reason to reboot them.
+  # Worker configs do not carry the etcd CA; no reason to reboot them.
   cps=$(yq -r '.nodes[] | select(.role == "controlplane") | .host | split(".") | .[0]' nodes.yaml)
   # The first one is cut off from the others until the second is back; skip its etcd wait.
   # shellcheck disable=SC2086 # host names, no spaces

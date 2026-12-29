@@ -34,7 +34,7 @@ scripts/secrets-sync.sh                    # 稼働 CP から再構成したバ�
 
 ### etcd CA は live apply では回らない（2026-09-13 実測）
 
-`cluster.etcd.ca` を再起動なしで当てると Talos は etcd の証明書をディスク上で差し替えるが、
+`EtcdCAConfig`（1.14 までは `cluster.etcd.ca`）を再起動なしで当てると Talos は etcd の証明書をディスク上で差し替えるが、
 etcd は葉証明書だけ握り直して CA プールは起動時のまま。結果、3 メンバーが互いの新しい証明書を
 `certificate signed by unknown authority` で拒否し（既存の raft ストリームだけで quorum が
 持つ）、kube-apiserver も新しい etcd 接続を張れなくなる（既存接続だけで生きている）。
